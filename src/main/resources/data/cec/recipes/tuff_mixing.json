@@ -1,0 +1,10 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "minecraft:cobblestone" },
+    { "item": "minecraft:andesite" }
+  ],
+  "results": [
+    { "item": "minecraft:tuff" }
+  ]
+}

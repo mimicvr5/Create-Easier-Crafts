@@ -1,0 +1,12 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    { "item": "create:empty_blaze_burner" },
+    { "tag": "ct:bb_mixing_items" },
+    { "amount": 27000, "fluid": "minecraft:lava" }
+  ],
+  "results": [
+    { "item": "create:blaze_burner" }
+  ]
+}
